@@ -1,0 +1,651 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<scan>
+	<version>6.2.0</version>
+	<date>2026-09-17 17:32:19</date>
+	<title>Non-genuine, most probably counterfeit product NTAG215 tag</title>
+	<uid nxp="false">04:31:63:01:BF:45:03</uid>
+	<hasndef>false</hasndef>
+	<section>
+		<subsection title="IC Manufacturer">
+			<block type="text">
+	<content>Non-genuine, most probably counterfeit product</content>
+</block>
+		</subsection>
+		<subsection title="IC Type">
+			<block type="text">
+	<content>NTAG215</content>
+</block>
+		</subsection>
+	</section>
+	<section>
+		<subsection title="No NDEF Data Storage Populated">
+			<block type="text">
+	<content></content>
+</block>
+		</subsection>
+	</section>
+	<section>
+		<subsection title="Memory Information">
+			<block type="text">
+	<content>504 bytes user memory
+‣ 126 pages, with 4 bytes per page</content>
+</block>
+		</subsection>
+		<subsection title="IC Information">
+			<block type="text">
+	<content>Full product name: NT2H1511G0DUx</content>
+</block>
+		</subsection>
+		<subsection title="Version information">
+			<block type="text">
+	<content>Vendor ID: Non-genuine, most probably counterfeit product<hexoutput> (0x04)</hexoutput>
+Type: NTAG<hexoutput> (0x04)</hexoutput>
+Subtype: 50 pF<hexoutput> (0x02)</hexoutput>
+Major version: 1<hexoutput> (0x01)</hexoutput>
+Minor version: V0<hexoutput> (0x00)</hexoutput>
+Storage size: 504 bytes<hexoutput> (0x11)</hexoutput>
+Protocol: ISO/IEC 14443-3<hexoutput> (0x03)</hexoutput>
+</content>
+</block>
+		</subsection>
+		<subsection title="Configuration information">
+			<block type="text">
+	<content>ASCII mirror disabled
+NFC counter: protected
+Wrong password attempts allowed: 7
+Strong load modulation disabled
+Configuration locked</content>
+</block>
+		</subsection>
+		<subsection title="Originality Check (asymmetric)">
+			<block type="text">
+	<content>Signature could not be verified with NXP public key</content>
+</block>
+		</subsection>
+		<subsection title="TagInfo Version">
+			<block type="text">
+	<content>Version :6.2.0</content>
+</block>
+		</subsection>
+		<subsection title="Device Info">
+			<block type="text">
+	<content>Device Model :motorola ( XT2153-1 )
+Android OS Version :13</content>
+</block>
+		</subsection>
+	</section>
+	<section>
+		<subsection title="Technologies Supported">
+			<block type="text">
+	<content>ISO/IEC 14443-3 (Type A) compatible
+ISO/IEC 14443-2 (Type A) compatible</content>
+</block>
+		</subsection>
+		<subsection title="Android Technology Information">
+			<block type="text">
+	<content>Tag description:
+‣ TAG: Tech [android.nfc.tech.NfcA, android.nfc.tech.MifareUltralight, android.nfc.tech.NdefFormatable]
+‣ Maximum transceive length: 253 bytes
+‣ Default maximum transceive time-out: 618 ms
+<hexoutput>MIFARE Classic support present in Android</hexoutput></content>
+</block>
+		</subsection>
+		<subsection title="Detailed Protocol Information">
+			<block type="text">
+	<content>ID: 04:31:63:01:BF:45:03
+ATQA: 0x4400
+SAK: 0x00</content>
+</block>
+		</subsection>
+		<subsection title="Memory Content">
+			<block type="Ultralight">
+	<address>0</address>
+	<data access="* " comment="(UID0-UID2, BCC0)">04 31 63 DE</data>
+</block>
+<block type="Ultralight">
+	<address>1</address>
+	<data access="* " comment="(UID3-UID6)">01 BF 45 03</data>
+</block>
+<block type="Ultralight">
+	<address>2</address>
+	<data access="* " comment="(BCC1, INT, LOCK0-LOCK1)">F8 48 0F E0</data>
+</block>
+<block type="Ultralight">
+	<address>3</address>
+	<data access="* " comment="(OTP0-OTP3)">F1 10 FF EE</data>
+</block>
+<block type="Ultralight">
+	<address>4</address>
+	<data access="+r">A5 00 00 00</data>
+</block>
+<block type="Ultralight">
+	<address>5</address>
+	<data access="+r">92 BB 98 C7</data>
+</block>
+<block type="Ultralight">
+	<address>6</address>
+	<data access="+r">6A 2C 91 B7</data>
+</block>
+<block type="Ultralight">
+	<address>7</address>
+	<data access="+r">A2 4E 4D BA</data>
+</block>
+<block type="Ultralight">
+	<address>8</address>
+	<data access="+r">DF 9C E8 21</data>
+</block>
+<block type="Ultralight">
+	<address>9</address>
+	<data access="+r">3B 5B 6C 69</data>
+</block>
+<block type="Ultralight">
+	<address>10</address>
+	<data access="+r">5E 63 72 01</data>
+</block>
+<block type="Ultralight">
+	<address>11</address>
+	<data access="+r">C9 DA AB E0</data>
+</block>
+<block type="Ultralight">
+	<address>12</address>
+	<data access="+r">E8 6B F2 CB</data>
+</block>
+<block type="Ultralight">
+	<address>13</address>
+	<data access="*r">72 CC 98 F2</data>
+</block>
+<block type="Ultralight">
+	<address>14</address>
+	<data access="*r">D9 60 0E A6</data>
+</block>
+<block type="Ultralight">
+	<address>15</address>
+	<data access="*r">43 BF 1D 58</data>
+</block>
+<block type="Ultralight">
+	<address>16</address>
+	<data access="*r">3E 06 BB 0E</data>
+</block>
+<block type="Ultralight">
+	<address>17</address>
+	<data access="*r">DB FA 22 56</data>
+</block>
+<block type="Ultralight">
+	<address>18</address>
+	<data access="*r">21 BF 91 88</data>
+</block>
+<block type="Ultralight">
+	<address>19</address>
+	<data access="*r">3E 94 DE F4</data>
+</block>
+<block type="Ultralight">
+	<address>20</address>
+	<data access="*r">6D 5E 64 E5</data>
+</block>
+<block type="Ultralight">
+	<address>21</address>
+	<data access="*r">03 2E 01 01</data>
+</block>
+<block type="Ultralight">
+	<address>22</address>
+	<data access="*r">03 1C 05 02</data>
+</block>
+<block type="Ultralight">
+	<address>23</address>
+	<data access="*r">30 35 34 32</data>
+</block>
+<block type="Ultralight">
+	<address>24</address>
+	<data access="*r">8C 5B DE F3</data>
+</block>
+<block type="Ultralight">
+	<address>25</address>
+	<data access="*r">36 2F EC 7B</data>
+</block>
+<block type="Ultralight">
+	<address>26</address>
+	<data access="*r">C7 0F 24 EA</data>
+</block>
+<block type="Ultralight">
+	<address>27</address>
+	<data access="*r">52 F6 F8 85</data>
+</block>
+<block type="Ultralight">
+	<address>28</address>
+	<data access="*r">34 94 77 38</data>
+</block>
+<block type="Ultralight">
+	<address>29</address>
+	<data access="*r">8E 01 11 27</data>
+</block>
+<block type="Ultralight">
+	<address>30</address>
+	<data access="*r">3B 0F 84 24</data>
+</block>
+<block type="Ultralight">
+	<address>31</address>
+	<data access="*r">50 7A AB 11</data>
+</block>
+<block type="Ultralight">
+	<address>32</address>
+	<data access="+r">7E F6 AF B7</data>
+</block>
+<block type="Ultralight">
+	<address>33</address>
+	<data access="+r">1D B5 CC 72</data>
+</block>
+<block type="Ultralight">
+	<address>34</address>
+	<data access="+r">6C 13 FC 2B</data>
+</block>
+<block type="Ultralight">
+	<address>35</address>
+	<data access="+r">44 D8 F7 80</data>
+</block>
+<block type="Ultralight">
+	<address>36</address>
+	<data access="+r">9E 25 41 84</data>
+</block>
+<block type="Ultralight">
+	<address>37</address>
+	<data access="+r">B1 68 EB 2A</data>
+</block>
+<block type="Ultralight">
+	<address>38</address>
+	<data access="+r">60 B4 52 76</data>
+</block>
+<block type="Ultralight">
+	<address>39</address>
+	<data access="+r">EE 3A A6 F2</data>
+</block>
+<block type="Ultralight">
+	<address>40</address>
+	<data access="+r">0D 16 9F 92</data>
+</block>
+<block type="Ultralight">
+	<address>41</address>
+	<data access="+r">3E 49 CD 85</data>
+</block>
+<block type="Ultralight">
+	<address>42</address>
+	<data access="+r">BC 4C 55 07</data>
+</block>
+<block type="Ultralight">
+	<address>43</address>
+	<data access="+r">28 3F BF 6F</data>
+</block>
+<block type="Ultralight">
+	<address>44</address>
+	<data access="+r">CA 63 5E A7</data>
+</block>
+<block type="Ultralight">
+	<address>45</address>
+	<data access="+r">D6 21 8C 71</data>
+</block>
+<block type="Ultralight">
+	<address>46</address>
+	<data access="+r">4F BA CA 2C</data>
+</block>
+<block type="Ultralight">
+	<address>47</address>
+	<data access="+r">0C A6 BB 44</data>
+</block>
+<block type="Ultralight">
+	<address>48</address>
+	<data access="+r">D8 BE A1 63</data>
+</block>
+<block type="Ultralight">
+	<address>49</address>
+	<data access="+r">5C A4 60 BA</data>
+</block>
+<block type="Ultralight">
+	<address>50</address>
+	<data access="+r">BC 9F 30 DD</data>
+</block>
+<block type="Ultralight">
+	<address>51</address>
+	<data access="+r">DB 55 8B CE</data>
+</block>
+<block type="Ultralight">
+	<address>52</address>
+	<data access="+r">5B E0 88 B2</data>
+</block>
+<block type="Ultralight">
+	<address>53</address>
+	<data access="+r">F1 8B EB 2A</data>
+</block>
+<block type="Ultralight">
+	<address>54</address>
+	<data access="+r">3C D5 14 51</data>
+</block>
+<block type="Ultralight">
+	<address>55</address>
+	<data access="+r">5E 22 24 09</data>
+</block>
+<block type="Ultralight">
+	<address>56</address>
+	<data access="+r">EF C3 98 8A</data>
+</block>
+<block type="Ultralight">
+	<address>57</address>
+	<data access="+r">2B AD A4 D8</data>
+</block>
+<block type="Ultralight">
+	<address>58</address>
+	<data access="+r">3E 86 B6 DF</data>
+</block>
+<block type="Ultralight">
+	<address>59</address>
+	<data access="+r">75 E1 FB E1</data>
+</block>
+<block type="Ultralight">
+	<address>60</address>
+	<data access="+r">B8 CB EA 89</data>
+</block>
+<block type="Ultralight">
+	<address>61</address>
+	<data access="+r">B6 E6 6F A2</data>
+</block>
+<block type="Ultralight">
+	<address>62</address>
+	<data access="+r">D3 5E 25 D2</data>
+</block>
+<block type="Ultralight">
+	<address>63</address>
+	<data access="+r">F4 57 7D F1</data>
+</block>
+<block type="Ultralight">
+	<address>64</address>
+	<data access="+r">69 25 CE 09</data>
+</block>
+<block type="Ultralight">
+	<address>65</address>
+	<data access="+r">F9 72 3F 55</data>
+</block>
+<block type="Ultralight">
+	<address>66</address>
+	<data access="+r">18 07 6F 0E</data>
+</block>
+<block type="Ultralight">
+	<address>67</address>
+	<data access="+r">C8 7F 88 00</data>
+</block>
+<block type="Ultralight">
+	<address>68</address>
+	<data access="+r">5B A7 04 7B</data>
+</block>
+<block type="Ultralight">
+	<address>69</address>
+	<data access="+r">7E 05 BB 97</data>
+</block>
+<block type="Ultralight">
+	<address>70</address>
+	<data access="+r">D2 81 EC 81</data>
+</block>
+<block type="Ultralight">
+	<address>71</address>
+	<data access="+r">6F 5C D9 11</data>
+</block>
+<block type="Ultralight">
+	<address>72</address>
+	<data access="+r">18 48 96 3F</data>
+</block>
+<block type="Ultralight">
+	<address>73</address>
+	<data access="+r">B7 18 80 3D</data>
+</block>
+<block type="Ultralight">
+	<address>74</address>
+	<data access="+r">E9 78 1A 9C</data>
+</block>
+<block type="Ultralight">
+	<address>75</address>
+	<data access="+r">B1 DA 83 A9</data>
+</block>
+<block type="Ultralight">
+	<address>76</address>
+	<data access="+r">B2 84 8E F4</data>
+</block>
+<block type="Ultralight">
+	<address>77</address>
+	<data access="+r">4C 7D B2 C8</data>
+</block>
+<block type="Ultralight">
+	<address>78</address>
+	<data access="+r">65 B4 A0 0D</data>
+</block>
+<block type="Ultralight">
+	<address>79</address>
+	<data access="+r">1C 2C 12 24</data>
+</block>
+<block type="Ultralight">
+	<address>80</address>
+	<data access="+r">03 D9 AF 68</data>
+</block>
+<block type="Ultralight">
+	<address>81</address>
+	<data access="+r">43 C6 2B E0</data>
+</block>
+<block type="Ultralight">
+	<address>82</address>
+	<data access="+r">56 9F 20 96</data>
+</block>
+<block type="Ultralight">
+	<address>83</address>
+	<data access="+r">81 5F 17 8D</data>
+</block>
+<block type="Ultralight">
+	<address>84</address>
+	<data access="+r">AF 33 83 B5</data>
+</block>
+<block type="Ultralight">
+	<address>85</address>
+	<data access="+r">15 3C 87 28</data>
+</block>
+<block type="Ultralight">
+	<address>86</address>
+	<data access="+r">45 30 25 6C</data>
+</block>
+<block type="Ultralight">
+	<address>87</address>
+	<data access="+r">88 81 D2 B8</data>
+</block>
+<block type="Ultralight">
+	<address>88</address>
+	<data access="+r">03 AE E4 7E</data>
+</block>
+<block type="Ultralight">
+	<address>89</address>
+	<data access="+r">2B 0C 4F 79</data>
+</block>
+<block type="Ultralight">
+	<address>90</address>
+	<data access="+r">8D 03 3E DB</data>
+</block>
+<block type="Ultralight">
+	<address>91</address>
+	<data access="+r">BE 7B AC 80</data>
+</block>
+<block type="Ultralight">
+	<address>92</address>
+	<data access="+r">95 16 65 04</data>
+</block>
+<block type="Ultralight">
+	<address>93</address>
+	<data access="+r">A7 95 EB 6B</data>
+</block>
+<block type="Ultralight">
+	<address>94</address>
+	<data access="+r">D3 5D B9 86</data>
+</block>
+<block type="Ultralight">
+	<address>95</address>
+	<data access="+r">08 CB 7E DA</data>
+</block>
+<block type="Ultralight">
+	<address>96</address>
+	<data access="+r">6D 7D FE 01</data>
+</block>
+<block type="Ultralight">
+	<address>97</address>
+	<data access="+r">82 9F B8 DB</data>
+</block>
+<block type="Ultralight">
+	<address>98</address>
+	<data access="+r">25 08 FF 9B</data>
+</block>
+<block type="Ultralight">
+	<address>99</address>
+	<data access="+r">F4 15 C6 83</data>
+</block>
+<block type="Ultralight">
+	<address>100</address>
+	<data access="+r">9D 31 89 38</data>
+</block>
+<block type="Ultralight">
+	<address>101</address>
+	<data access="+r">D3 65 B2 89</data>
+</block>
+<block type="Ultralight">
+	<address>102</address>
+	<data access="+r">98 61 7D 10</data>
+</block>
+<block type="Ultralight">
+	<address>103</address>
+	<data access="+r">20 6C F1 E1</data>
+</block>
+<block type="Ultralight">
+	<address>104</address>
+	<data access="+r">BF A6 FE 35</data>
+</block>
+<block type="Ultralight">
+	<address>105</address>
+	<data access="+r">B6 6C 03 A8</data>
+</block>
+<block type="Ultralight">
+	<address>106</address>
+	<data access="+r">9E 37 9F 38</data>
+</block>
+<block type="Ultralight">
+	<address>107</address>
+	<data access="+r">BA 21 8B 41</data>
+</block>
+<block type="Ultralight">
+	<address>108</address>
+	<data access="+r">5D 30 9F 0A</data>
+</block>
+<block type="Ultralight">
+	<address>109</address>
+	<data access="+r">78 51 16 37</data>
+</block>
+<block type="Ultralight">
+	<address>110</address>
+	<data access="+r">E2 7D 31 21</data>
+</block>
+<block type="Ultralight">
+	<address>111</address>
+	<data access="+r">8A 54 5A 10</data>
+</block>
+<block type="Ultralight">
+	<address>112</address>
+	<data access="+r">16 5A 7F 6D</data>
+</block>
+<block type="Ultralight">
+	<address>113</address>
+	<data access="+r">C8 CE 68 94</data>
+</block>
+<block type="Ultralight">
+	<address>114</address>
+	<data access="+r">4C 4B 2B B5</data>
+</block>
+<block type="Ultralight">
+	<address>115</address>
+	<data access="+r">6C 89 47 A6</data>
+</block>
+<block type="Ultralight">
+	<address>116</address>
+	<data access="+r">CD 4B 93 52</data>
+</block>
+<block type="Ultralight">
+	<address>117</address>
+	<data access="+r">E8 B2 BC 04</data>
+</block>
+<block type="Ultralight">
+	<address>118</address>
+	<data access="+r">63 F2 B4 68</data>
+</block>
+<block type="Ultralight">
+	<address>119</address>
+	<data access="+r">DC B6 36 DB</data>
+</block>
+<block type="Ultralight">
+	<address>120</address>
+	<data access="+r">9E 71 7E 3C</data>
+</block>
+<block type="Ultralight">
+	<address>121</address>
+	<data access="+r">18 26 52 06</data>
+</block>
+<block type="Ultralight">
+	<address>122</address>
+	<data access="+r">AF 28 47 DF</data>
+</block>
+<block type="Ultralight">
+	<address>123</address>
+	<data access="+r">57 5A 24 CA</data>
+</block>
+<block type="Ultralight">
+	<address>124</address>
+	<data access="+r">E4 56 77 B0</data>
+</block>
+<block type="Ultralight">
+	<address>125</address>
+	<data access="+r">0E B7 C6 D5</data>
+</block>
+<block type="Ultralight">
+	<address>126</address>
+	<data access="+r">E1 8B 1A CD</data>
+</block>
+<block type="Ultralight">
+	<address>127</address>
+	<data access="+r">EF 4F 5D 83</data>
+</block>
+<block type="Ultralight">
+	<address>128</address>
+	<data access="+r">06 4A A1 EB</data>
+</block>
+<block type="Ultralight">
+	<address>129</address>
+	<data access="+r">7D 44 58 A3</data>
+</block>
+<block type="Ultralight">
+	<address>130</address>
+	<data access="*r" comment="(LOCK2-LOCK4, CHK)">01 00 0F BD</data>
+</block>
+<block type="Ultralight">
+	<address>131</address>
+	<data access="*r" comment="(CFG, MIRROR, AUTH0)">00 00 00 04</data>
+</block>
+<block type="Ultralight">
+	<address>132</address>
+	<data access="*r" comment="(ACCESS)" length="2">5F 00</data>
+</block>
+<block type="Ultralight">
+	<address>133</address>
+	<data access="+P" comment="(PWD0-PWD3)" secure="true"/>
+</block>
+<block type="Ultralight">
+	<address>134</address>
+	<data access="+P" comment="(PACK0-PACK1)" secure="true" length="2"/>
+</block>
+<block type="text">
+	<content>
+  *:locked &amp; blocked, x:locked,
+  +:blocked, .:un(b)locked, ?:unknown
+  r:readable (write-protected),
+  p:password protected, -:write-only
+  P:password protected write-only</content>
+</block>
+		</subsection>
+	</section>
+</scan>

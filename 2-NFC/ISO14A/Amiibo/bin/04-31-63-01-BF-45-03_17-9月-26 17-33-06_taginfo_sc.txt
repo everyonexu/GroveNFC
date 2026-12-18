@@ -1,0 +1,212 @@
+** TagInfo Scan (version 6.2.0) 17-9月-26 17:33:06 **
+Report Type: -- IC INFO ------------------------------
+
+# IC Manufacturer:
+Non-genuine, most probably counterfeit product
+
+# IC Type:
+NTAG215
+
+-- NDEF ------------------------------
+
+# No NDEF Data Storage Populated:
+
+-- EXTRA ------------------------------
+
+# Memory Information:
+504 bytes user memory
+* 126 pages, with 4 bytes per page
+
+# IC Information:
+Full product name: NT2H1511G0DUx
+
+# Version information:
+Vendor ID: Non-genuine, most probably counterfeit product (0x04)
+Type: NTAG (0x04)
+Subtype: 50 pF (0x02)
+Major version: 1 (0x01)
+Minor version: V0 (0x00)
+Storage size: 504 bytes (0x11)
+Protocol: ISO/IEC 14443-3 (0x03)
+
+
+# Configuration information:
+ASCII mirror disabled
+NFC counter: protected
+Wrong password attempts allowed: 7
+Strong load modulation disabled
+Configuration locked
+
+# Originality Check (asymmetric):
+Signature could not be verified with NXP public key
+
+# TagInfo Version:
+Version :6.2.0
+
+# Device Info:
+Device Model :motorola ( XT2153-1 )
+Android OS Version :13
+
+-- FULL SCAN ------------------------------
+
+# Technologies Supported:
+ISO/IEC 14443-3 (Type A) compatible
+ISO/IEC 14443-2 (Type A) compatible
+
+# Android Technology Information:
+Tag description:
+* TAG: Tech [android.nfc.tech.NfcA, android.nfc.tech.MifareUltralight, android.nfc.tech.NdefFormatable]
+* Maximum transceive length: 253 bytes
+* Default maximum transceive time-out: 618 ms
+MIFARE Classic support present in Android
+
+# Detailed Protocol Information:
+ID: 04:31:63:01:BF:45:03
+ATQA: 0x4400
+SAK: 0x00
+
+# Memory Content:
+[00] *  04:31:63 DE (UID0-UID2, BCC0)
+[01] *  01:BF:45:03 (UID3-UID6)
+[02] *  F8 48 0F E0 (BCC1, INT, LOCK0-LOCK1)
+[03] *  F1:10:FF:EE (OTP0-OTP3)
+[04] +r A5 00 00 00 |.␀␀␀|
+[05] +r 92 BB 98 C7 |....|
+[06] +r 6A 2C 91 B7 |j,..|
+[07] +r A2 4E 4D BA |.NM.|
+[08] +r DF 9C E8 21 |...!|
+[09] +r 3B 5B 6C 69 |;[li|
+[0A] +r 5E 63 72 01 |^cr␁|
+[0B] +r C9 DA AB E0 |....|
+[0C] +r E8 6B F2 CB |.k..|
+[0D] *r 72 CC 98 F2 |r...|
+[0E] *r D9 60 0E A6 |.`␎.|
+[0F] *r 43 BF 1D 58 |C.␝X|
+[10] *r 3E 06 BB 0E |>␆.␎|
+[11] *r DB FA 22 56 |.."V|
+[12] *r 21 BF 91 88 |!...|
+[13] *r 3E 94 DE F4 |>...|
+[14] *r 6D 5E 64 E5 |m^d.|
+[15] *r 03 2E 01 01 |␃.␁␁|
+[16] *r 03 1C 05 02 |␃␜␅␂|
+[17] *r 30 35 34 32 |0542|
+[18] *r 8C 5B DE F3 |.[..|
+[19] *r 36 2F EC 7B |6/.{|
+[1A] *r C7 0F 24 EA |.␏$.|
+[1B] *r 52 F6 F8 85 |R...|
+[1C] *r 34 94 77 38 |4.w8|
+[1D] *r 8E 01 11 27 |.␁␑'|
+[1E] *r 3B 0F 84 24 |;␏.$|
+[1F] *r 50 7A AB 11 |Pz.␑|
+[20] +r 7E F6 AF B7 |~...|
+[21] +r 1D B5 CC 72 |␝..r|
+[22] +r 6C 13 FC 2B |l␓.+|
+[23] +r 44 D8 F7 80 |D...|
+[24] +r 9E 25 41 84 |.%A.|
+[25] +r B1 68 EB 2A |.h.*|
+[26] +r 60 B4 52 76 |`.Rv|
+[27] +r EE 3A A6 F2 |.:..|
+[28] +r 0D 16 9F 92 |␍␖..|
+[29] +r 3E 49 CD 85 |>I..|
+[2A] +r BC 4C 55 07 |.LU␇|
+[2B] +r 28 3F BF 6F |(?.o|
+[2C] +r CA 63 5E A7 |.c^.|
+[2D] +r D6 21 8C 71 |.!.q|
+[2E] +r 4F BA CA 2C |O..,|
+[2F] +r 0C A6 BB 44 |␌..D|
+[30] +r D8 BE A1 63 |...c|
+[31] +r 5C A4 60 BA |\.`.|
+[32] +r BC 9F 30 DD |..0.|
+[33] +r DB 55 8B CE |.U..|
+[34] +r 5B E0 88 B2 |[...|
+[35] +r F1 8B EB 2A |...*|
+[36] +r 3C D5 14 51 |<.␔Q|
+[37] +r 5E 22 24 09 |^"$␉|
+[38] +r EF C3 98 8A |....|
+[39] +r 2B AD A4 D8 |+...|
+[3A] +r 3E 86 B6 DF |>...|
+[3B] +r 75 E1 FB E1 |u...|
+[3C] +r B8 CB EA 89 |....|
+[3D] +r B6 E6 6F A2 |..o.|
+[3E] +r D3 5E 25 D2 |.^%.|
+[3F] +r F4 57 7D F1 |.W}.|
+[40] +r 69 25 CE 09 |i%.␉|
+[41] +r F9 72 3F 55 |.r?U|
+[42] +r 18 07 6F 0E |␘␇o␎|
+[43] +r C8 7F 88 00 |.␡.␀|
+[44] +r 5B A7 04 7B |[.␄{|
+[45] +r 7E 05 BB 97 |~␅..|
+[46] +r D2 81 EC 81 |....|
+[47] +r 6F 5C D9 11 |o\.␑|
+[48] +r 18 48 96 3F |␘H.?|
+[49] +r B7 18 80 3D |.␘.=|
+[4A] +r E9 78 1A 9C |.x␚.|
+[4B] +r B1 DA 83 A9 |....|
+[4C] +r B2 84 8E F4 |....|
+[4D] +r 4C 7D B2 C8 |L}..|
+[4E] +r 65 B4 A0 0D |e..␍|
+[4F] +r 1C 2C 12 24 |␜,␒$|
+[50] +r 03 D9 AF 68 |␃..h|
+[51] +r 43 C6 2B E0 |C.+.|
+[52] +r 56 9F 20 96 |V.␠.|
+[53] +r 81 5F 17 8D |._␗.|
+[54] +r AF 33 83 B5 |.3..|
+[55] +r 15 3C 87 28 |␕<.(|
+[56] +r 45 30 25 6C |E0%l|
+[57] +r 88 81 D2 B8 |....|
+[58] +r 03 AE E4 7E |␃..~|
+[59] +r 2B 0C 4F 79 |+␌Oy|
+[5A] +r 8D 03 3E DB |.␃>.|
+[5B] +r BE 7B AC 80 |.{..|
+[5C] +r 95 16 65 04 |.␖e␄|
+[5D] +r A7 95 EB 6B |...k|
+[5E] +r D3 5D B9 86 |.]..|
+[5F] +r 08 CB 7E DA |␈.~.|
+[60] +r 6D 7D FE 01 |m}.␁|
+[61] +r 82 9F B8 DB |....|
+[62] +r 25 08 FF 9B |%␈..|
+[63] +r F4 15 C6 83 |.␕..|
+[64] +r 9D 31 89 38 |.1.8|
+[65] +r D3 65 B2 89 |.e..|
+[66] +r 98 61 7D 10 |.a}␐|
+[67] +r 20 6C F1 E1 |␠l..|
+[68] +r BF A6 FE 35 |...5|
+[69] +r B6 6C 03 A8 |.l␃.|
+[6A] +r 9E 37 9F 38 |.7.8|
+[6B] +r BA 21 8B 41 |.!.A|
+[6C] +r 5D 30 9F 0A |]0.␊|
+[6D] +r 78 51 16 37 |xQ␖7|
+[6E] +r E2 7D 31 21 |.}1!|
+[6F] +r 8A 54 5A 10 |.TZ␐|
+[70] +r 16 5A 7F 6D |␖Z␡m|
+[71] +r C8 CE 68 94 |..h.|
+[72] +r 4C 4B 2B B5 |LK+.|
+[73] +r 6C 89 47 A6 |l.G.|
+[74] +r CD 4B 93 52 |.K.R|
+[75] +r E8 B2 BC 04 |...␄|
+[76] +r 63 F2 B4 68 |c..h|
+[77] +r DC B6 36 DB |..6.|
+[78] +r 9E 71 7E 3C |.q~<|
+[79] +r 18 26 52 06 |␘&R␆|
+[7A] +r AF 28 47 DF |.(G.|
+[7B] +r 57 5A 24 CA |WZ$.|
+[7C] +r E4 56 77 B0 |.Vw.|
+[7D] +r 0E B7 C6 D5 |␎...|
+[7E] +r E1 8B 1A CD |..␚.|
+[7F] +r EF 4F 5D 83 |.O].|
+[80] +r 06 4A A1 EB |␆J..|
+[81] +r 7D 44 58 A3 |}DX.|
+[82] *r 01 00 0F BD (LOCK2-LOCK4, CHK)
+[83] *r 00 00 00 04 (CFG, MIRROR, AUTH0)
+[84] *r 5F 00 -- -- (ACCESS)
+[85] +P XX XX XX XX (PWD0-PWD3)
+[86] +P XX XX -- -- (PACK0-PACK1)
+
+  *:locked & blocked, x:locked,
+  +:blocked, .:un(b)locked, ?:unknown
+  r:readable (write-protected),
+  p:password protected, -:write-only
+  P:password protected write-only
+
+--------------------------------------
+

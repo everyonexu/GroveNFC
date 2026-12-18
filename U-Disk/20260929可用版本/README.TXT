@@ -1,0 +1,4 @@
+EN
+547583DE389E864CC901AC3F7E381A55
+GroveNFC
+Please back up this file first.
